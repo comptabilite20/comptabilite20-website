@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://comptabilite20.github.io/comptabilite20-website/sitemap.xml
